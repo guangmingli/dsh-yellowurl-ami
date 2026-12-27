@@ -1,5 +1,7 @@
 # dsh-yellowurl-ami · 艾米AI找客户 DeepSeek Harness 连接器
 
+> 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 > 国内分发：Gitee 源码仓库 `https://gitee.com/gitee0001/dsh-yellowurl-ami` + DSH「发现 · 自定义插件索引」（见下文「安装」）。
 
 **一句话价值：** 装上它，在 DeepSeek Harness（DSH）对话里点一次「连接艾米AI找客户」完成 OAuth 授权，就能让 Agent 用 `mcp__ami__*` 工具查中国企业工商信息与公开联系方式、按地区 / 行业找客户、批量核验并导出带电话的 CSV 名单。
@@ -9,7 +11,7 @@
 | 项目 | 内容 |
 | --- | --- |
 | 包名 | `dsh-yellowurl-ami` |
-| 版本 | `1.0.0` |
+| 版本 | `1.0.1` |
 | 能力分类 | 集成与连接（二级：办公与文档） |
 | 支持的 profile | `web`、`desktop`（需要 `mcpManager` 与 `systemPrompt` 服务） |
 | 兼容性 | DeepSeek Harness `>=0.3.0-rc.5 <0.4.0` |
@@ -19,7 +21,19 @@
 
 ## 安装
 
+### 从 npm 安装（推荐）
+
+在 DSH 所在机器上执行（Desktop 应用把 `web` 换成 `desktop`）：
+
+```sh
+dsh plugin --profile web add dsh-yellowurl-ami
+dsh plugin --profile desktop add dsh-yellowurl-ami
+```
+
+### 从 Gitee 仓库安装
+
 在 DSH 所在机器上执行（从 Gitee 仓库安装；Desktop 应用把 `web` 换成 `desktop`）：
+
 
 ```sh
 dsh plugin --profile web add git+https://gitee.com/gitee0001/dsh-yellowurl-ami.git
